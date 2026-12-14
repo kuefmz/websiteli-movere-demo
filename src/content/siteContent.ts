@@ -311,7 +311,7 @@ export const siteContent = {
       qualifications: "Qualifiche"
     },
     cta: {
-      appointment: "Prenota ora",
+      appointment: "Appuntamento",
       treatments: "Vedi trattamenti"
     },
     hero: {
@@ -416,7 +416,7 @@ export const siteContent = {
       qualifications: "Qualifications"
     },
     cta: {
-      appointment: "Book now",
+      appointment: "Appointment",
       treatments: "View treatments"
     },
     hero: {
@@ -521,7 +521,7 @@ export const siteContent = {
       qualifications: "Titulaciones"
     },
     cta: {
-      appointment: "Reservar ahora",
+      appointment: "Cita",
       treatments: "Ver tratamientos"
     },
     hero: {
@@ -626,7 +626,7 @@ export const siteContent = {
       qualifications: "Qualifications"
     },
     cta: {
-      appointment: "Réserver",
+      appointment: "Rendez-vous",
       treatments: "Voir les traitements"
     },
     hero: {
