@@ -1,21 +1,18 @@
+/* Brand tokens are injected from src/config/brand.ts by HomePage.astro. */
 :root {
-  --color-black: var(--brandBlack, #080a09);
-  --color-white: #ffffff;
-  --color-paper: #f8f6f1;
-  --color-mist: #f7eeee;
-  --color-accent: #b83b34;
-  --color-accent-dark: #8f241f;
-  --color-accent-soft: #f1b5ad;
-  --color-ink: #151816;
-  --color-muted: #656b67;
-  --color-warm-line: rgb(184 59 52 / 0.16);
-  --color-line: rgb(21 24 22 / 0.12);
-  --color-line-dark: rgb(255 255 255 / 0.16);
-  --shadow-soft: 0 24px 70px rgb(8 10 9 / 0.12);
-  --shadow-card: 0 18px 50px rgb(8 10 9 / 0.08);
+  --color-paper: var(--color-white);
+  --color-mist: color-mix(in srgb, var(--color-white) 96%, var(--color-accent));
+  --color-accent-dark: color-mix(in srgb, var(--color-accent) 70%, var(--color-black));
+  --color-accent-soft: color-mix(in srgb, var(--color-accent) 65%, var(--color-white));
+  --color-ink: var(--color-black);
+  --color-warm-line: rgb(var(--color-accent-rgb) / 0.16);
+  --color-line: rgb(var(--color-black-rgb) / 0.12);
+  --color-line-dark: rgb(var(--color-white-rgb) / 0.16);
+  --shadow-soft: 0 24px 70px rgb(var(--color-black-rgb) / 0.12);
+  --shadow-card: 0 18px 50px rgb(var(--color-black-rgb) / 0.08);
   --radius: 8px;
-  --font-body: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-display: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-body: "Roboto", Arial, sans-serif;
+  --font-display: var(--font-body);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -54,7 +51,7 @@ button {
 }
 
 :focus-visible {
-  outline: 3px solid rgb(184 59 52 / 0.42);
+  outline: 3px solid rgb(var(--color-accent-rgb) / 0.42);
   outline-offset: 4px;
 }
 
@@ -68,7 +65,7 @@ button {
   background: var(--color-white);
   color: var(--color-black);
   padding: 0.7rem 1rem;
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .skip-link:focus {
@@ -90,7 +87,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: rgb(8 10 9 / 0.94);
+  background: var(--color-black);
   border-bottom: 1px solid var(--color-line-dark);
   backdrop-filter: blur(18px);
 }
@@ -127,10 +124,10 @@ button {
 }
 
 .nav-panel a {
-  color: rgb(255 255 255 / 0.78);
+  color: rgb(var(--color-white-rgb) / 0.78);
   text-decoration: none;
   font-size: 0.9rem;
-  font-weight: 760;
+  font-weight: 700;
   white-space: nowrap;
   transition: color 180ms var(--ease);
 }
@@ -153,12 +150,12 @@ button {
   gap: 0.45rem;
   border: 1px solid var(--color-line-dark);
   border-radius: 999px;
-  background: rgb(255 255 255 / 0.06);
+  background: rgb(var(--color-white-rgb) / 0.06);
   color: var(--color-white);
   text-decoration: none;
   padding: 0.58rem 0.82rem;
   font-size: 0.88rem;
-  font-weight: 800;
+  font-weight: 700;
   white-space: nowrap;
 }
 
@@ -179,7 +176,7 @@ button {
   gap: 0.38rem;
   border: 1px solid var(--color-line-dark);
   border-radius: 999px;
-  background: rgb(255 255 255 / 0.06);
+  background: rgb(var(--color-white-rgb) / 0.06);
   color: var(--color-white);
   padding: 0.48rem 0.72rem;
   font-size: 0.8rem;
@@ -192,8 +189,8 @@ button {
 
 .language-menu[open] summary,
 .language-menu summary:hover {
-  background: rgb(255 255 255 / 0.1);
-  border-color: rgb(255 255 255 / 0.28);
+  background: rgb(var(--color-white-rgb) / 0.1);
+  border-color: rgb(var(--color-white-rgb) / 0.28);
 }
 
 .language-menu summary::-webkit-details-marker {
@@ -225,9 +222,9 @@ button {
   gap: 0.18rem;
   border: 1px solid var(--color-line-dark);
   border-radius: var(--radius);
-  background: rgb(8 10 9 / 0.98);
+  background: rgb(var(--color-black-rgb) / 0.98);
   padding: 0.42rem;
-  box-shadow: 0 24px 54px rgb(0 0 0 / 0.38);
+  box-shadow: 0 24px 54px rgb(var(--color-black-rgb) / 0.38);
   backdrop-filter: blur(18px);
   transform-origin: top right;
   animation: menuIn 160ms var(--ease) both;
@@ -243,7 +240,7 @@ button {
   align-items: center;
   gap: 0.52rem;
   border-radius: 6px;
-  color: rgb(255 255 255 / 0.76);
+  color: rgb(var(--color-white-rgb) / 0.76);
   text-decoration: none;
   padding: 0.58rem 0.7rem;
   font-size: 0.78rem;
@@ -253,7 +250,7 @@ button {
 
 .language-list a:hover,
 .language-list a.is-active {
-  background: rgb(184 59 52 / 0.2);
+  background: rgb(var(--color-accent-rgb) / 0.2);
   color: var(--color-white);
 }
 
@@ -269,14 +266,14 @@ button {
   border: 1px solid var(--color-accent);
   border-radius: 999px;
   background: var(--color-accent);
-  color: var(--color-white);
+  color: var(--color-black);
   padding: 0.78rem 1.18rem;
   text-decoration: none;
   font-size: 0.93rem;
-  font-weight: 850;
+  font-weight: 900;
   line-height: 1.1;
   white-space: nowrap;
-  box-shadow: 0 18px 38px rgb(184 59 52 / 0.24);
+  box-shadow: 0 18px 38px rgb(var(--color-accent-rgb) / 0.24);
   transition: transform 180ms var(--ease), background 180ms var(--ease), border-color 180ms var(--ease);
 }
 
@@ -292,6 +289,7 @@ button {
   transform: translateY(-2px);
   background: var(--color-accent-dark);
   border-color: var(--color-accent-dark);
+  color: var(--color-white);
 }
 
 .button-light {
@@ -304,18 +302,23 @@ button {
 .button-light:hover {
   background: var(--color-mist);
   border-color: var(--color-mist);
+  color: var(--color-black);
+}
+
+.button-appointment {
+  background: var(--color-appointment);
+  border-color: var(--color-appointment);
+  color: var(--color-white);
+  box-shadow: 0 18px 38px rgb(var(--color-appointment-rgb) / 0.24);
+}
+
+.button-appointment:hover {
+  background: var(--color-appointment-hover);
+  border-color: var(--color-appointment-hover);
 }
 
 .nav-cta {
-  background: var(--color-accent);
-  border-color: var(--color-accent);
-  color: var(--color-white);
-  box-shadow: 0 16px 34px rgb(184 59 52 / 0.24);
-}
-
-.nav-cta:hover {
-  background: var(--color-accent-dark);
-  border-color: var(--color-accent-dark);
+  box-shadow: 0 16px 34px rgb(var(--color-appointment-rgb) / 0.24);
 }
 
 .button-ghost,
@@ -325,12 +328,12 @@ button {
 }
 
 .button-ghost {
-  border-color: rgb(255 255 255 / 0.42);
+  border-color: rgb(var(--color-white-rgb) / 0.42);
   color: var(--color-white);
 }
 
 .button-ghost-light {
-  border-color: rgb(255 255 255 / 0.42);
+  border-color: rgb(var(--color-white-rgb) / 0.42);
   color: var(--color-white);
 }
 
@@ -361,7 +364,7 @@ button {
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, var(--color-black) 36%, rgb(8 10 9 / 0.9) 41%, rgb(8 10 9 / 0.58) 49%, transparent 60%);
+  background: linear-gradient(90deg, var(--color-black) 36%, rgb(var(--color-black-rgb) / 0.9) 41%, rgb(var(--color-black-rgb) / 0.58) 49%, transparent 60%);
 }
 
 .hero-grid {
@@ -381,7 +384,7 @@ button {
 
 .eyebrow {
   margin: 0 0 0.9rem;
-  color: var(--color-accent);
+  color: var(--color-accent-dark);
   font-size: 0.78rem;
   font-weight: 900;
   letter-spacing: 0.12em;
@@ -389,6 +392,7 @@ button {
 }
 
 .hero .eyebrow,
+.treatments-section .eyebrow,
 .appointment-section .eyebrow {
   color: var(--color-accent-soft);
 }
@@ -404,7 +408,7 @@ h1,
 h2 {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: 650;
+  font-weight: 700;
   line-height: 1.02;
   letter-spacing: 0;
 }
@@ -429,20 +433,20 @@ h3 {
   margin: 0.55rem 0 0;
   font-family: var(--font-display);
   font-size: clamp(1.85rem, 3.3vw, 2.75rem);
-  color: rgb(255 255 255 / 0.86);
+  color: rgb(var(--color-white-rgb) / 0.86);
 }
 
 .service-line {
   margin: 0.65rem 0 0;
   color: var(--color-accent-soft);
   font-size: clamp(1.12rem, 1.5vw, 1.36rem);
-  font-weight: 850;
+  font-weight: 900;
 }
 
 .hero-text {
   max-width: 62ch;
   margin: 1.15rem 0 0;
-  color: rgb(255 255 255 / 0.8);
+  color: rgb(var(--color-white-rgb) / 0.8);
   font-size: clamp(1.08rem, 1.18vw, 1.22rem);
 }
 
@@ -456,7 +460,7 @@ h3 {
 
 .hero-note {
   margin: 1.1rem 0 0;
-  color: rgb(255 255 255 / 0.64);
+  color: rgb(var(--color-white-rgb) / 0.64);
   font-size: 0.98rem;
 }
 
@@ -466,20 +470,20 @@ h3 {
   padding: 1rem;
   border: 1px solid var(--color-line-dark);
   border-radius: var(--radius);
-  background: rgb(8 10 9 / 0.36);
+  background: rgb(var(--color-black-rgb) / 0.36);
   backdrop-filter: blur(18px);
 }
 
 .hero-panel span {
   padding: 0.85rem 0.9rem;
   border-radius: 6px;
-  background: rgb(255 255 255 / 0.08);
-  color: rgb(255 255 255 / 0.86);
-  font-weight: 780;
+  background: rgb(var(--color-white-rgb) / 0.08);
+  color: rgb(var(--color-white-rgb) / 0.86);
+  font-weight: 700;
 }
 
 .trust-strip {
-  background: #0d100f;
+  background: var(--color-black);
   border-bottom: 1px solid var(--color-line-dark);
 }
 
@@ -494,9 +498,9 @@ h3 {
   align-items: center;
   border-left: 1px solid var(--color-line-dark);
   padding: 1rem clamp(1rem, 2vw, 1.4rem);
-  color: rgb(255 255 255 / 0.82);
+  color: rgb(var(--color-white-rgb) / 0.82);
   font-size: 0.98rem;
-  font-weight: 820;
+  font-weight: 700;
 }
 
 .trust-grid div:last-child {
@@ -524,8 +528,8 @@ h3 {
 
 .conditions-section {
   background:
-    linear-gradient(180deg, var(--color-paper), #fff 62%),
-    radial-gradient(circle at top right, rgb(184 59 52 / 0.08), transparent 36%);
+    linear-gradient(180deg, var(--color-paper), var(--color-white) 62%),
+    radial-gradient(circle at top right, rgb(var(--color-accent-rgb) / 0.08), transparent 36%);
 }
 
 .section-intro p:last-child,
@@ -572,11 +576,11 @@ h3 {
 .clinic-card:hover {
   transform: translateY(-3px);
   border-color: var(--color-warm-line);
-  box-shadow: 0 24px 62px rgb(8 10 9 / 0.1);
+  box-shadow: 0 24px 62px rgb(var(--color-black-rgb) / 0.1);
 }
 
 .card-index {
-  color: var(--color-accent);
+  color: var(--color-accent-dark);
   font-size: 0.78rem;
   font-weight: 900;
 }
@@ -609,7 +613,7 @@ h3 {
 }
 
 .treatments-section .split-heading > p:last-child {
-  color: rgb(255 255 255 / 0.7);
+  color: rgb(var(--color-white-rgb) / 0.7);
 }
 
 .split-heading,
@@ -654,20 +658,20 @@ h3 {
   border: 1px solid var(--color-line-dark);
   border-top: 3px solid var(--color-accent);
   border-radius: var(--radius);
-  background: rgb(255 255 255 / 0.055);
+  background: rgb(var(--color-white-rgb) / 0.055);
   padding: 1.25rem;
   transition: transform 180ms var(--ease), background 180ms var(--ease), border-color 180ms var(--ease);
 }
 
 .treatment-list article:hover {
   transform: translateY(-3px);
-  border-color: rgb(255 255 255 / 0.26);
-  background: rgb(255 255 255 / 0.075);
+  border-color: rgb(var(--color-white-rgb) / 0.26);
+  background: rgb(var(--color-white-rgb) / 0.075);
 }
 
 .treatment-list p {
   margin: 0.45rem 0 0;
-  color: rgb(255 255 255 / 0.66);
+  color: rgb(var(--color-white-rgb) / 0.66);
   font-size: 0.92rem;
   line-height: 1.55;
 }
@@ -678,8 +682,8 @@ h3 {
 
 .about-section {
   background:
-    linear-gradient(180deg, #fff 0%, var(--color-paper) 46%, var(--color-mist) 100%),
-    radial-gradient(circle at 14% 12%, rgb(184 59 52 / 0.1), transparent 34%);
+    linear-gradient(180deg, var(--color-white) 0%, var(--color-paper) 46%, var(--color-mist) 100%),
+    radial-gradient(circle at 14% 12%, rgb(var(--color-accent-rgb) / 0.1), transparent 34%);
 }
 
 .about-layout {
@@ -707,7 +711,7 @@ h3 {
   padding-left: 1.1rem;
   color: var(--color-ink);
   font-size: 1rem;
-  font-weight: 760;
+  font-weight: 700;
   line-height: 1.55;
 }
 
@@ -725,11 +729,11 @@ h3 {
   justify-content: flex-start;
   gap: 0.48rem;
   height: 100%;
-  border: 1px solid rgb(255 255 255 / 0.12);
+  border: 1px solid rgb(var(--color-white-rgb) / 0.12);
   border-radius: var(--radius);
   background:
-    linear-gradient(135deg, rgb(8 10 9 / 0.98), rgb(28 21 20 / 0.98)),
-    radial-gradient(circle at top right, rgb(184 59 52 / 0.24), transparent 42%);
+    linear-gradient(135deg, rgb(var(--color-black-rgb) / 0.98), rgb(var(--color-black-rgb) / 0.98)),
+    radial-gradient(circle at top right, rgb(var(--color-accent-rgb) / 0.24), transparent 42%);
   color: var(--color-white);
   padding: clamp(0.82rem, 1.8vw, 1.05rem);
   box-shadow: var(--shadow-soft);
@@ -741,9 +745,9 @@ h3 {
   overflow: hidden;
   width: min(100%, clamp(170px, 19vw, 214px));
   aspect-ratio: 1;
-  border: 1px solid rgb(241 181 173 / 0.28);
+  border: 1px solid rgb(var(--color-accent-rgb) / 0.28);
   border-radius: 50%;
-  background: rgb(255 255 255 / 0.06);
+  background: rgb(var(--color-white-rgb) / 0.06);
 }
 
 .about-photo-frame::after {
@@ -751,7 +755,7 @@ h3 {
   position: absolute;
   inset: auto 0 0;
   height: 34%;
-  background: linear-gradient(0deg, rgb(8 10 9 / 0.42), transparent);
+  background: linear-gradient(0deg, rgb(var(--color-black-rgb) / 0.42), transparent);
   pointer-events: none;
 }
 
@@ -766,7 +770,7 @@ h3 {
   margin: 0;
   font-family: var(--font-display);
   font-size: clamp(1.22rem, 2vw, 1.64rem);
-  font-weight: 650;
+  font-weight: 700;
   line-height: 1.05;
 }
 
@@ -774,7 +778,7 @@ h3 {
   margin: 0.12rem 0 0;
   color: var(--color-accent-soft);
   font-size: 0.82rem;
-  font-weight: 850;
+  font-weight: 900;
 }
 
 .about-credentials {
@@ -785,13 +789,13 @@ h3 {
 }
 
 .about-credentials span {
-  border: 1px solid rgb(255 255 255 / 0.2);
+  border: 1px solid rgb(var(--color-white-rgb) / 0.2);
   border-radius: 999px;
-  background: rgb(255 255 255 / 0.08);
+  background: rgb(var(--color-white-rgb) / 0.08);
   padding: 0.28rem 0.44rem;
-  color: rgb(255 255 255 / 0.86);
+  color: rgb(var(--color-white-rgb) / 0.86);
   font-size: 0.66rem;
-  font-weight: 850;
+  font-weight: 900;
   line-height: 1.2;
 }
 
@@ -801,7 +805,7 @@ h3 {
   justify-content: center;
   border: 1px solid var(--color-line);
   border-radius: var(--radius);
-  background: rgb(255 255 255 / 0.9);
+  background: rgb(var(--color-white-rgb) / 0.9);
   padding: clamp(1rem, 2.2vw, 1.4rem);
   box-shadow: var(--shadow-card);
 }
@@ -814,7 +818,7 @@ h3 {
 
 .about-story strong {
   color: var(--color-ink);
-  font-weight: 650;
+  font-weight: 700;
 }
 
 .about-story p + p {
@@ -832,14 +836,14 @@ h3 {
   border: 1px solid var(--color-warm-line);
   border-radius: var(--radius);
   background:
-    linear-gradient(180deg, rgb(255 255 255 / 0.96), rgb(255 255 255 / 0.8)),
+    linear-gradient(180deg, rgb(var(--color-white-rgb) / 0.96), rgb(var(--color-white-rgb) / 0.8)),
     linear-gradient(90deg, var(--color-accent) 0 3px, transparent 3px);
   padding: 1.25rem;
-  box-shadow: 0 16px 46px rgb(8 10 9 / 0.06);
+  box-shadow: 0 16px 46px rgb(var(--color-black-rgb) / 0.06);
 }
 
 .about-points span {
-  color: var(--color-accent);
+  color: var(--color-accent-dark);
   font-size: 0.72rem;
   font-weight: 900;
   text-transform: uppercase;
@@ -878,14 +882,14 @@ h3 {
   border-radius: var(--radius);
   border: 1px solid var(--color-warm-line);
   background:
-    linear-gradient(180deg, rgb(255 255 255 / 0.92), rgb(247 238 238 / 0.72)),
+    linear-gradient(180deg, rgb(var(--color-white-rgb) / 0.92), color-mix(in srgb, var(--color-white) 92%, var(--color-accent))),
     linear-gradient(90deg, var(--color-accent) 0 3px, transparent 3px);
-  box-shadow: 0 14px 42px rgb(8 10 9 / 0.055);
+  box-shadow: 0 14px 42px rgb(var(--color-black-rgb) / 0.055);
 }
 
 .location-highlights li {
   padding: 1.25rem;
-  font-weight: 820;
+  font-weight: 700;
 }
 
 .location-cards article {
@@ -949,8 +953,8 @@ h3 {
 
 .appointment-section {
   background:
-    linear-gradient(135deg, rgb(8 10 9 / 0.98), rgb(22 15 14 / 0.98)),
-    radial-gradient(circle at top right, rgb(184 59 52 / 0.2), transparent 38%);
+    linear-gradient(135deg, rgb(var(--color-black-rgb) / 0.98), rgb(var(--color-black-rgb) / 0.98)),
+    radial-gradient(circle at top right, rgb(var(--color-accent-rgb) / 0.2), transparent 38%);
   color: var(--color-white);
 }
 
@@ -961,7 +965,7 @@ h3 {
 .appointment-section p {
   max-width: 62ch;
   margin-top: 1rem;
-  color: rgb(255 255 255 / 0.72);
+  color: rgb(var(--color-white-rgb) / 0.72);
 }
 
 .appointment-card {
@@ -969,7 +973,7 @@ h3 {
   gap: 0.75rem;
   border: 1px solid var(--color-line-dark);
   border-radius: var(--radius);
-  background: rgb(255 255 255 / 0.075);
+  background: rgb(var(--color-white-rgb) / 0.075);
   padding: 1rem;
   backdrop-filter: blur(16px);
 }
@@ -977,14 +981,14 @@ h3 {
 .appointment-card span {
   border-radius: 6px;
   border-left: 3px solid var(--color-accent);
-  background: rgb(255 255 255 / 0.08);
+  background: rgb(var(--color-white-rgb) / 0.08);
   padding: 1rem;
-  color: rgb(255 255 255 / 0.84);
-  font-weight: 780;
+  color: rgb(var(--color-white-rgb) / 0.84);
+  font-weight: 700;
 }
 
 .site-footer {
-  background: #0d100f;
+  background: var(--color-black);
   color: var(--color-white);
   padding-block: 3rem 1.2rem;
 }
@@ -1001,12 +1005,12 @@ h3 {
   font-size: 0.82rem;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: rgb(255 255 255 / 0.52);
+  color: rgb(var(--color-white-rgb) / 0.52);
 }
 
 .site-footer a {
   display: table;
-  color: rgb(255 255 255 / 0.78);
+  color: rgb(var(--color-white-rgb) / 0.78);
   text-decoration: none;
   margin-top: 0.35rem;
 }

@@ -7,15 +7,13 @@ Movere is a physiotherapy and movement care practice in Florence / Firenze, Ital
 ## Brand Identity
 
 - Name: Movere
-- Visual identity: black, white, red, soft background, and muted text
-- Approved palette: `#111111`, `#FFFFFF`, `#C1121F`, `#F7F5F2`, `#6F6A66`
-- Tone: premium, calm, confident, medical, human, and trustworthy
-- Location feel: Florentine and refined, never touristy
-- Logo: primary brand identity supplied as `public/assets/movere-logo-reference.png`, consisting only of the icon and the word MOVERE
-- The V in MOVERE is red; the other letters are black or white depending on context
-- The icon uses thin, elegant strokes inspired by human proportion, movement, and body mechanics
-
-Do not redesign, redraw, trace, generate, or replace the logo unless explicitly requested. Preserve the supplied logo image, spacing, proportions, typography, and colors. The header logo must show only the icon and MOVERE wordmark.
+- Visual identity: charcoal, off-white, teal-blue, and red exclusively for appointment CTAs.
+- Approved palette extracted from page 2: `#282825`, `#F6F5F5`, `#1498A9`; appointment red `#B83B34`.
+- Typeface: Roboto, all 12 original supplied TTF files in `public/assets/fonts/`.
+- Tone: premium, calm, confident, medical, human, and trustworthy.
+- Original Illustrator asset: `assets/brand/MOVERECLINIC_logo.ai` (all 18 pages).
+- Live logo: `public/assets/brand/movere-page-2.svg`, the second artboard's vector artwork, cropped to remove empty margins and with transparent background.
+- Keep the approved artwork unchanged; use the icon and complete Movere Clinic wordmark.
 
 ## Tech Stack
 
@@ -56,7 +54,7 @@ Brand settings are in:
 src/config/brand.ts
 ```
 
-Colors are defined once in `BRAND.colors` and passed to CSS variables from `src/pages/index.astro`.
+Colors are defined in `BRAND.colors` and passed to CSS variables from `src/components/HomePage.astro`.
 
 Do not hardcode editable copy inside components unless it is purely decorative or structural.
 
@@ -91,10 +89,10 @@ Appointment requests currently use a direct WhatsApp CTA. Set the production num
 
 ## Logo And Browser Tab Assets
 
-- Logo: `public/assets/movere-logo-reference.png`
-- Browser tab icon: `public/assets/logo.png`
+- Logo: `public/assets/brand/movere-page-2.svg`
+- Browser tab icon: `public/assets/brand/movere-icon.png`
 
-Head links for these assets live in `src/pages/index.astro` and must use base-safe URLs.
+Head links for these assets live in `src/components/HomePage.astro` and must use base-safe URLs.
 
 ## What Not To Add
 

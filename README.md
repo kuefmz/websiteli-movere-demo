@@ -100,45 +100,31 @@ Brand values live in:
 src/config/brand.ts
 ```
 
-Approved palette:
+Approved palette (sRGB from page 2 of the original Illustrator logo):
 
-- black: `#111111`
-- white: `#FFFFFF`
-- red: `#C1121F`
-- soft background: `#F7F5F2`
-- muted text: `#6F6A66`
+- Charcoal: `#282825`
+- Off-white: `#F6F5F5`
+- Teal-blue: `#1498A9`
+- Appointment buttons only: `#B83B34` (hover: `#8F241F`)
 
-The main CSS receives those values as variables in:
-
-```text
-src/styles/global.css
-```
+The CSS variables are set from `src/config/brand.ts` in `src/components/HomePage.astro`.
+The primary typeface is the supplied Roboto family, self-hosted under `public/assets/fonts/`.
 
 ## Edit Logo
 
-The website uses the approved Movere logo image. The header shows the icon and `MOVERE` only. The logo component is:
-
-```text
-src/components/Logo.astro
-```
-
-The logo image asset is:
-
-```text
-public/assets/movere-logo-reference.png
-```
-
-Do not redraw or replace this logo unless the client provides a new approved logo file. Route logo references through `withBase(...)` for GitHub Pages.
+The original, complete 18-artboard Illustrator file is preserved in `assets/brand/MOVERECLINIC_logo.ai`.
+The live header and footer use the unaltered vector paths from artboard 2, with the outer empty margins and solid background removed for web layout, in `public/assets/brand/movere-page-2.svg`.
+The favicon uses its original icon on the brand charcoal background.
 
 ## Browser Tab Icon
 
 The browser tab icon uses:
 
 ```text
-public/assets/logo.png
+public/assets/brand/movere-icon.png
 ```
 
-The head links in `src/pages/index.astro` must point to this file through `withBase(...)`.
+The head links in `src/components/HomePage.astro` must point to this file through `withBase(...)`.
 
 ## Language Switching
 

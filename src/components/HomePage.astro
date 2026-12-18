@@ -9,6 +9,19 @@ interface Props {
 
 const { lang } = Astro.props;
 const content = siteContent[lang];
+const rgbChannels = (hex: string) => hex.slice(1).match(/../g)!.map((channel) => parseInt(channel, 16)).join(" ");
+const brandStyle = {
+  "--color-black": BRAND.colors.black,
+  "--color-white": BRAND.colors.white,
+  "--color-accent": BRAND.colors.blue,
+  "--color-appointment": BRAND.colors.appointmentRed,
+  "--color-appointment-hover": BRAND.colors.appointmentRedHover,
+  "--color-muted": BRAND.colors.muted,
+  "--color-black-rgb": rgbChannels(BRAND.colors.black),
+  "--color-white-rgb": rgbChannels(BRAND.colors.white),
+  "--color-accent-rgb": rgbChannels(BRAND.colors.blue),
+  "--color-appointment-rgb": rgbChannels(BRAND.colors.appointmentRed)
+};
 const aboutPhoto = "/assets/jamal-alzaidy.jpeg";
 const absoluteUrl = (path: string) => new URL(withBase(path), Astro.site).href;
 const canonical = absoluteUrl(languageMeta[lang].path);
@@ -36,7 +49,7 @@ const jsonLd = {
 ---
 
 <!doctype html>
-<html lang={languageMeta[lang].tag}>
+<html lang={languageMeta[lang].tag} style={brandStyle}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -64,6 +77,8 @@ const jsonLd = {
     <link rel="icon" href={withBase(BRAND.favicon)} type="image/png" />
     <link rel="apple-touch-icon" href={withBase(BRAND.favicon)} />
     <link rel="manifest" href={withBase("/site.webmanifest")} />
+    <link rel="stylesheet" href={withBase("/assets/fonts/roboto.css")} />
+    <link rel="preload" href={withBase("/assets/fonts/Roboto-Regular.ttf")} as="font" type="font/ttf" crossorigin="anonymous" />
     <link rel="preload" as="image" href={withBase(BRAND.heroImage)} />
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
@@ -83,7 +98,7 @@ const jsonLd = {
     <header class="site-header">
       <nav class="nav-shell" aria-label={content.accessibility.navigation}>
         <a class="brand-lockup" href={withBase(languageMeta[lang].path)} aria-label={`${BRAND.name} – ${content.nav.home}`}>
-          <img src={withBase(BRAND.logo)} alt="" width="1536" height="1024" decoding="async" />
+          <img src={withBase(BRAND.logo)} alt="" width="271" height="78" decoding="async" />
         </a>
         <input class="nav-state" id="nav-state" type="checkbox" aria-label={content.accessibility.menu} aria-controls="nav-links nav-actions" />
         <label class="nav-toggle" for="nav-state" aria-hidden="true">
@@ -113,7 +128,7 @@ const jsonLd = {
             <svg aria-hidden="true" viewBox="0 0 24 24"><path d={phoneIconPath} /></svg>
             {BRAND.contact.phoneDisplay}
           </a>
-          <a class="button button-light nav-cta" href="#appointment">
+          <a class="button button-appointment nav-cta" href="#appointment">
             <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 2a1 1 0 0 1 1 1v1h8V3a1 1 0 1 1 2 0v1h1.5A2.5 2.5 0 0 1 22 6.5v12A2.5 2.5 0 0 1 19.5 21h-15A2.5 2.5 0 0 1 2 18.5v-12A2.5 2.5 0 0 1 4.5 4H6V3a1 1 0 0 1 1-1Zm12.5 8h-15v8.5c0 .28.22.5.5.5h14c.28 0 .5-.22.5-.5V10ZM5 6a.5.5 0 0 0-.5.5V8h15V6.5A.5.5 0 0 0 19 6H5Z"/></svg>
             {content.cta.appointment}
           </a>
@@ -132,7 +147,7 @@ const jsonLd = {
             <p class="service-line">{content.hero.service}</p>
             <p class="hero-text">{content.hero.text}</p>
             <div class="hero-actions">
-              <a class="button" href="#appointment">
+              <a class="button button-appointment" href="#appointment">
                 <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 2a1 1 0 0 1 1 1v1h8V3a1 1 0 1 1 2 0v1h1.5A2.5 2.5 0 0 1 22 6.5v12A2.5 2.5 0 0 1 19.5 21h-15A2.5 2.5 0 0 1 2 18.5v-12A2.5 2.5 0 0 1 4.5 4H6V3a1 1 0 0 1 1-1Zm12.5 8h-15v8.5c0 .28.22.5.5.5h14c.28 0 .5-.22.5-.5V10ZM5 6a.5.5 0 0 0-.5.5V8h15V6.5A.5.5 0 0 0 19 6H5Z"/></svg>
                 {content.cta.appointment}
               </a>
@@ -198,7 +213,7 @@ const jsonLd = {
           ))}
         </div>
         <div class="section-wrap inline-cta">
-          <a class="button" href="#appointment">
+          <a class="button button-appointment" href="#appointment">
             <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 2a1 1 0 0 1 1 1v1h8V3a1 1 0 1 1 2 0v1h1.5A2.5 2.5 0 0 1 22 6.5v12A2.5 2.5 0 0 1 19.5 21h-15A2.5 2.5 0 0 1 2 18.5v-12A2.5 2.5 0 0 1 4.5 4H6V3a1 1 0 0 1 1-1Zm12.5 8h-15v8.5c0 .28.22.5.5.5h14c.28 0 .5-.22.5-.5V10ZM5 6a.5.5 0 0 0-.5.5V8h15V6.5A.5.5 0 0 0 19 6H5Z"/></svg>
             {content.cta.appointment}
           </a>
@@ -330,7 +345,7 @@ const jsonLd = {
     <footer class="site-footer">
       <div class="section-wrap footer-grid">
         <div>
-          <img src={withBase(BRAND.logo)} alt={BRAND.name} width="1536" height="1024" loading="lazy" />
+          <img src={withBase(BRAND.logo)} alt="Movere Clinic" width="271" height="78" loading="lazy" />
           <p>{content.hero.service}</p>
         </div>
         <div>

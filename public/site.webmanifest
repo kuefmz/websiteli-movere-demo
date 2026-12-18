@@ -3,12 +3,12 @@
   "short_name": "MOVERE",
   "icons": [
     {
-      "src": "assets/movere-logo.png",
+      "src": "assets/brand/movere-icon.png",
       "sizes": "512x512",
       "type": "image/png"
     }
   ],
-  "theme_color": "#111111",
-  "background_color": "#F8F6F1",
+  "theme_color": "#282825",
+  "background_color": "#F6F5F5",
   "display": "standalone"
 }
