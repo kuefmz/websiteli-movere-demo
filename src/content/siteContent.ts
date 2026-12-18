@@ -320,6 +320,7 @@ export const siteContent = {
       tagline: "movimento è vita",
       service: "Fisioterapia e Osteopatia",
       serviceLocation: "a Firenze",
+      serviceIntro: "Percorsi personalizzati per ridurre il dolore, recuperare la mobilità, tornare alle attività che ami e migliorare la qualità della vita.",
       imageAlt: "Jamal assiste una paziente durante uno squat in palestra",
       text:
         "Valutazione, trattamento e riabilitazione per dolore, postura, infortuni sportivi e recupero funzionale. Un percorso costruito sul tuo corpo, sui tuoi obiettivi e sulla qualità del movimento.",
@@ -426,6 +427,7 @@ export const siteContent = {
       tagline: "movement is life",
       service: "Physiotherapy and Osteopathy",
       serviceLocation: "in Florence",
+      serviceIntro: "Personalised treatment plans to reduce pain, restore mobility, return to the activities you love and improve your quality of life.",
       imageAlt: "Jamal supports a patient during a squat in the gym",
       text:
         "Assessment, treatment and rehabilitation for pain, posture, sports injuries and functional recovery. Care tailored to your needs, goals and the way you move.",
@@ -532,6 +534,7 @@ export const siteContent = {
       tagline: "movimiento es vida",
       service: "Fisioterapia y Osteopatía",
       serviceLocation: "en Florencia",
+      serviceIntro: "Planes de tratamiento personalizados para reducir el dolor, recuperar la movilidad, volver a las actividades que te gustan y mejorar tu calidad de vida.",
       imageAlt: "Jamal ayuda a una paciente a hacer una sentadilla en el gimnasio",
       text:
         "Evaluación, tratamiento y rehabilitación para dolor, postura, lesiones deportivas y recuperación funcional. Un proceso construido alrededor de tu cuerpo, tus objetivos y la calidad del movimiento.",
@@ -638,6 +641,7 @@ export const siteContent = {
       tagline: "le mouvement est la vie",
       service: "Physiothérapie et Ostéopathie",
       serviceLocation: "à Florence",
+      serviceIntro: "Des parcours de soins personnalisés pour réduire la douleur, retrouver votre mobilité, reprendre les activités que vous aimez et améliorer votre qualité de vie.",
       imageAlt: "Jamal accompagne une patiente lors d’un squat en salle de sport",
       text:
         "Évaluation, traitement et rééducation pour douleur, posture, blessures sportives et récupération fonctionnelle. Un parcours construit autour de votre corps, vos objectifs et la qualité du mouvement.",

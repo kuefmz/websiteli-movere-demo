@@ -144,7 +144,8 @@ const jsonLd = {
           <div class="hero-copy">
             <h1 id="hero-title">{content.hero.title}</h1>
             <p class="tagline">{content.hero.tagline}</p>
-            <p class="service-line"><strong>{content.hero.service}</strong> {content.hero.serviceLocation}</p>
+            <p class="service-line"><strong>{content.hero.service} {content.hero.serviceLocation}</strong></p>
+            <p class="hero-text hero-intro">{content.hero.serviceIntro}</p>
             <p class="hero-text">{content.hero.text}</p>
             <div class="hero-actions">
               <a class="button button-appointment" href="#appointment">
@@ -331,7 +332,10 @@ const jsonLd = {
                 <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24"><path d={phoneIconPath} /></svg>
                 {BRAND.contact.phoneDisplay}
               </a>
-              <a class="button button-ghost-light" href={`mailto:${BRAND.contact.email}`}>{BRAND.contact.email}</a>
+              <a class="button button-light" href={`mailto:${BRAND.contact.email}`}>
+                <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 2v.3l9 6 9-6V6H3Zm18 3-8.45 5.63a1 1 0 0 1-1.1 0L3 9v9h18V9Z"/></svg>
+                {BRAND.contact.email}
+              </a>
             </div>
           </div>
           <div class="appointment-card">
