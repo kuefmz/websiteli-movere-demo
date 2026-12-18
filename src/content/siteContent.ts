@@ -135,154 +135,242 @@ const commonConditions = {
 const commonTreatments = {
   it: [
     {
-      title: "Terapia manuale",
-      text: "Tecniche mirate per ridurre dolore e rigidità, migliorare la mobilità articolare e preparare il corpo al movimento attivo."
+      id: "approach",
+      title: "Approccio terapeutico",
+      items: [
+        {
+          title: "Terapia manuale",
+          text: "Tecniche mirate per ridurre dolore e rigidità, migliorare la mobilità articolare e preparare il corpo al movimento attivo."
+        },
+        {
+          title: "Manipolazione fasciale",
+          text: "Lavoro manuale mirato sulla fascia e sui tessuti molli, integrato in un percorso personalizzato di mobilità e movimento."
+        },
+        {
+          title: "Esercizio terapeutico",
+          text: "Esercizi progressivi e personalizzati per recuperare forza, controllo, equilibrio e sicurezza nei gesti quotidiani."
+        },
+        {
+          title: "Osteopatia",
+          text: "Valutazione e trattamento manuale delle relazioni tra mobilità, postura e funzione, con un approccio globale alla persona."
+        }
+      ]
     },
     {
-      title: "Esercizio terapeutico",
-      text: "Esercizi progressivi e personalizzati per recuperare forza, controllo, equilibrio e sicurezza nei gesti quotidiani."
+      id: "rehabilitation",
+      title: "Programmi di riabilitazione",
+      items: [
+        {
+          title: "Riabilitazione post-operatoria",
+          text: "Percorsi graduali dopo interventi ortopedici, con obiettivi chiari per mobilità, carico, forza e ritorno all'autonomia."
+        },
+        {
+          title: "Riabilitazione sportiva",
+          text: "Programmi per rientrare ad allenamento e sport con progressioni misurabili, gestione del carico e prevenzione delle recidive."
+        },
+        {
+          title: "Riabilitazione neurologica",
+          text: "Supporto per equilibrio, coordinazione, cammino e autonomia nelle condizioni neurologiche, inclusi esiti di ictus."
+        },
+        {
+          title: "Fisioterapia geriatrica",
+          text: "Trattamenti dedicati a mobilità, forza, sicurezza nel cammino e prevenzione delle cadute nelle persone anziane."
+        }
+      ]
     },
     {
-      title: "Osteopatia",
-      text: "Valutazione e trattamento manuale delle relazioni tra mobilità, postura e funzione, con un approccio globale alla persona."
-    },
-    {
-      title: "Riabilitazione post-operatoria",
-      text: "Percorsi graduali dopo interventi ortopedici, con obiettivi chiari per mobilità, carico, forza e ritorno all'autonomia."
-    },
-    {
-      title: "Riabilitazione sportiva",
-      text: "Programmi per rientrare ad allenamento e sport con progressioni misurabili, gestione del carico e prevenzione delle recidive."
-    },
-    {
-      title: "Riabilitazione neurologica",
-      text: "Supporto per equilibrio, coordinazione, cammino e autonomia nelle condizioni neurologiche, inclusi esiti di ictus."
-    },
-    {
-      title: "Fisioterapia geriatrica",
-      text: "Trattamenti dedicati a mobilità, forza, sicurezza nel cammino e prevenzione delle cadute nelle persone anziane."
-    },
-    {
-      title: "Prevenzione e mantenimento",
-      text: "Sedute e programmi per mantenere i risultati, migliorare le abitudini di movimento e ridurre il rischio di nuovi episodi."
-    },
-    {
-      title: "Trattamenti a domicilio",
-      text: "Assistenza fisioterapica quando spostarsi è difficile, con obiettivi pratici per recupero, autonomia e qualità della vita."
+      id: "independence",
+      title: "Salute e autonomia",
+      items: [
+        {
+          title: "Prevenzione e mantenimento",
+          text: "Sedute e programmi per mantenere i risultati, migliorare le abitudini di movimento e ridurre il rischio di nuovi episodi."
+        },
+        {
+          title: "Fisioterapia a domicilio",
+          text: "Assistenza fisioterapica quando spostarsi è difficile, con obiettivi pratici per recupero, autonomia e qualità della vita."
+        }
+      ]
     }
   ],
   en: [
     {
-      title: "Manual therapy",
-      text: "Targeted hands-on techniques to reduce pain and stiffness, improve joint mobility and prepare the body for active movement."
+      id: "approach",
+      title: "Therapeutic approach",
+      items: [
+        {
+          title: "Manual therapy",
+          text: "Targeted hands-on techniques to reduce pain and stiffness, improve joint mobility and prepare the body for active movement."
+        },
+        {
+          title: "Fascial Manipulation",
+          text: "Targeted manual work on the fascia and surrounding soft tissues as part of a personalised movement and mobility plan."
+        },
+        {
+          title: "Therapeutic exercise",
+          text: "Progressive, personalised exercises to rebuild strength, control, balance and confidence in everyday movement."
+        },
+        {
+          title: "Osteopathy",
+          text: "Manual assessment and treatment of mobility, posture and function, with a whole-person clinical perspective."
+        }
+      ]
     },
     {
-      title: "Therapeutic exercise",
-      text: "Progressive, personalised exercises to rebuild strength, control, balance and confidence in everyday movement."
+      id: "rehabilitation",
+      title: "Rehabilitation programmes",
+      items: [
+        {
+          title: "Post-operative rehabilitation",
+          text: "Step-by-step recovery after orthopaedic surgery, with clear goals for mobility, loading, strength and independence."
+        },
+        {
+          title: "Sports rehabilitation",
+          text: "Return-to-training and return-to-sport programmes with measurable progressions, load management and recurrence prevention."
+        },
+        {
+          title: "Neurological rehabilitation",
+          text: "Support for balance, coordination, walking and autonomy in neurological conditions, including stroke recovery."
+        },
+        {
+          title: "Geriatric physiotherapy",
+          text: "Care focused on mobility, strength, walking safely and preventing falls in older adults."
+        }
+      ]
     },
     {
-      title: "Osteopathy",
-      text: "Manual assessment and treatment of mobility, posture and function, with a whole-person clinical perspective."
-    },
-    {
-      title: "Post-operative rehabilitation",
-      text: "Step-by-step recovery after orthopaedic surgery, with clear goals for mobility, loading, strength and independence."
-    },
-    {
-      title: "Sports rehabilitation",
-      text: "Return-to-training and return-to-sport programmes with measurable progressions, load management and recurrence prevention."
-    },
-    {
-      title: "Neurological rehabilitation",
-      text: "Support for balance, coordination, walking and autonomy in neurological conditions, including stroke recovery."
-    },
-    {
-      title: "Geriatric physiotherapy",
-      text: "Care focused on mobility, strength, walking safely and preventing falls in older adults."
-    },
-    {
-      title: "Prevention and maintenance",
-      text: "Sessions and programmes to maintain results, improve movement habits and reduce the risk of recurring symptoms."
-    },
-    {
-      title: "Home visits",
-      text: "Physiotherapy support when travel is difficult, with practical goals for recovery, autonomy and quality of life."
+      id: "independence",
+      title: "Health and independence",
+      items: [
+        {
+          title: "Prevention and maintenance",
+          text: "Sessions and programmes to maintain results, improve movement habits and reduce the risk of recurring symptoms."
+        },
+        {
+          title: "Home physiotherapy",
+          text: "Physiotherapy support when travel is difficult, with practical goals for recovery, autonomy and quality of life."
+        }
+      ]
     }
   ],
   es: [
     {
-      title: "Terapia manual",
-      text: "Técnicas específicas para reducir dolor y rigidez, mejorar la movilidad articular y preparar el cuerpo para el movimiento activo."
+      id: "approach",
+      title: "Enfoque terapéutico",
+      items: [
+        {
+          title: "Terapia manual",
+          text: "Técnicas específicas para reducir dolor y rigidez, mejorar la movilidad articular y preparar el cuerpo para el movimiento activo."
+        },
+        {
+          title: "Manipulación fascial",
+          text: "Trabajo manual específico sobre la fascia y los tejidos blandos, integrado en un plan personalizado de movilidad y movimiento."
+        },
+        {
+          title: "Ejercicio terapéutico",
+          text: "Ejercicios progresivos y personalizados para recuperar fuerza, control, equilibrio y seguridad en la vida diaria."
+        },
+        {
+          title: "Osteopatía",
+          text: "Evaluación y tratamiento manual de movilidad, postura y función, con una visión clínica global de la persona."
+        }
+      ]
     },
     {
-      title: "Ejercicio terapéutico",
-      text: "Ejercicios progresivos y personalizados para recuperar fuerza, control, equilibrio y seguridad en la vida diaria."
+      id: "rehabilitation",
+      title: "Programas de rehabilitación",
+      items: [
+        {
+          title: "Rehabilitación postoperatoria",
+          text: "Recuperación gradual tras cirugía ortopédica, con objetivos claros de movilidad, carga, fuerza y autonomía."
+        },
+        {
+          title: "Rehabilitación deportiva",
+          text: "Programas para volver al entrenamiento y al deporte con progresiones medibles, control de carga y prevención de recaídas."
+        },
+        {
+          title: "Rehabilitación neurológica",
+          text: "Apoyo para equilibrio, coordinación, marcha y autonomía en condiciones neurológicas, incluidos ictus."
+        },
+        {
+          title: "Fisioterapia geriátrica",
+          text: "Tratamientos centrados en movilidad, fuerza, seguridad al caminar y prevención de caídas en personas mayores."
+        }
+      ]
     },
     {
-      title: "Osteopatía",
-      text: "Evaluación y tratamiento manual de movilidad, postura y función, con una visión clínica global de la persona."
-    },
-    {
-      title: "Rehabilitación postoperatoria",
-      text: "Recuperación gradual tras cirugía ortopédica, con objetivos claros de movilidad, carga, fuerza y autonomía."
-    },
-    {
-      title: "Rehabilitación deportiva",
-      text: "Programas para volver al entrenamiento y al deporte con progresiones medibles, control de carga y prevención de recaídas."
-    },
-    {
-      title: "Rehabilitación neurológica",
-      text: "Apoyo para equilibrio, coordinación, marcha y autonomía en condiciones neurológicas, incluidos ictus."
-    },
-    {
-      title: "Fisioterapia geriátrica",
-      text: "Tratamientos centrados en movilidad, fuerza, seguridad al caminar y prevención de caídas en personas mayores."
-    },
-    {
-      title: "Prevención y mantenimiento",
-      text: "Sesiones y programas para mantener resultados, mejorar hábitos de movimiento y reducir el riesgo de nuevos episodios."
-    },
-    {
-      title: "Tratamientos a domicilio",
-      text: "Atención fisioterapéutica cuando desplazarse es difícil, con objetivos prácticos de recuperación, autonomía y calidad de vida."
+      id: "independence",
+      title: "Salud y autonomía",
+      items: [
+        {
+          title: "Prevención y mantenimiento",
+          text: "Sesiones y programas para mantener resultados, mejorar hábitos de movimiento y reducir el riesgo de nuevos episodios."
+        },
+        {
+          title: "Fisioterapia a domicilio",
+          text: "Atención fisioterapéutica cuando desplazarse es difícil, con objetivos prácticos de recuperación, autonomía y calidad de vida."
+        }
+      ]
     }
   ],
   fr: [
     {
-      title: "Thérapie manuelle",
-      text: "Techniques ciblées pour réduire douleur et raideur, améliorer la mobilité articulaire et préparer le corps au mouvement actif."
+      id: "approach",
+      title: "Approche thérapeutique",
+      items: [
+        {
+          title: "Thérapie manuelle",
+          text: "Techniques ciblées pour réduire douleur et raideur, améliorer la mobilité articulaire et préparer le corps au mouvement actif."
+        },
+        {
+          title: "Manipulation fasciale",
+          text: "Travail manuel ciblé sur le fascia et les tissus mous, intégré à un parcours personnalisé de mobilité et de mouvement."
+        },
+        {
+          title: "Exercice thérapeutique",
+          text: "Exercices progressifs et personnalisés pour retrouver force, contrôle, équilibre et confiance dans les gestes quotidiens."
+        },
+        {
+          title: "Ostéopathie",
+          text: "Évaluation et traitement manuel de la mobilité, de la posture et de la fonction, avec une approche globale de la personne."
+        }
+      ]
     },
     {
-      title: "Exercice thérapeutique",
-      text: "Exercices progressifs et personnalisés pour retrouver force, contrôle, équilibre et confiance dans les gestes quotidiens."
+      id: "rehabilitation",
+      title: "Programmes de rééducation",
+      items: [
+        {
+          title: "Rééducation post-opératoire",
+          text: "Récupération graduelle après chirurgie orthopédique, avec objectifs clairs de mobilité, charge, force et autonomie."
+        },
+        {
+          title: "Rééducation sportive",
+          text: "Programmes de retour à l'entraînement et au sport avec progressions mesurables, gestion de charge et prévention des récidives."
+        },
+        {
+          title: "Rééducation neurologique",
+          text: "Accompagnement de l'équilibre, de la coordination, de la marche et de l'autonomie, y compris après AVC."
+        },
+        {
+          title: "Physiothérapie gériatrique",
+          text: "Soins centrés sur mobilité, force, sécurité à la marche et prévention des chutes chez les personnes âgées."
+        }
+      ]
     },
     {
-      title: "Ostéopathie",
-      text: "Évaluation et traitement manuel de la mobilité, de la posture et de la fonction, avec une approche globale de la personne."
-    },
-    {
-      title: "Rééducation post-opératoire",
-      text: "Récupération graduelle après chirurgie orthopédique, avec objectifs clairs de mobilité, charge, force et autonomie."
-    },
-    {
-      title: "Rééducation sportive",
-      text: "Programmes de retour à l'entraînement et au sport avec progressions mesurables, gestion de charge et prévention des récidives."
-    },
-    {
-      title: "Rééducation neurologique",
-      text: "Accompagnement de l'équilibre, de la coordination, de la marche et de l'autonomie, y compris après AVC."
-    },
-    {
-      title: "Physiothérapie gériatrique",
-      text: "Soins centrés sur mobilité, force, sécurité à la marche et prévention des chutes chez les personnes âgées."
-    },
-    {
-      title: "Prévention et entretien",
-      text: "Séances et programmes pour maintenir les résultats, améliorer les habitudes de mouvement et limiter les récidives."
-    },
-    {
-      title: "Soins à domicile",
-      text: "Physiothérapie lorsque se déplacer est difficile, avec des objectifs concrets de récupération, autonomie et qualité de vie."
+      id: "independence",
+      title: "Santé et autonomie",
+      items: [
+        {
+          title: "Prévention et entretien",
+          text: "Séances et programmes pour maintenir les résultats, améliorer les habitudes de mouvement et limiter les récidives."
+        },
+        {
+          title: "Physiothérapie à domicile",
+          text: "Physiothérapie lorsque se déplacer est difficile, avec des objectifs concrets de récupération, autonomie et qualité de vie."
+        }
+      ]
     }
   ]
 };
@@ -322,8 +410,6 @@ export const siteContent = {
       serviceLocation: "a Firenze",
       serviceIntro: "Percorsi personalizzati per ridurre il dolore, recuperare la mobilità, tornare alle attività che ami e migliorare la qualità della vita.",
       imageAlt: "Jamal assiste una paziente durante uno squat in palestra",
-      text:
-        "Valutazione, trattamento e riabilitazione per dolore, postura, infortuni sportivi e recupero funzionale. Un percorso costruito sul tuo corpo, sui tuoi obiettivi e sulla qualità del movimento.",
       note: "Prima visita accurata, spiegazioni chiare e un piano di lavoro concreto."
     },
     trust: ["Percorsi su misura", "Fisioterapia e Osteopatia", "Sport, postura, riabilitazione", "Trattamenti a domicilio"],
@@ -339,7 +425,7 @@ export const siteContent = {
       title: "Trattamenti mirati, progressivi e facili da seguire.",
       intro:
         "Ogni piano combina le tecniche più adatte alla tua situazione: terapia manuale, osteopatia, esercizio terapeutico, educazione al movimento e strategie di prevenzione.",
-      items: commonTreatments.it
+      groups: commonTreatments.it
     },
     about: {
       eyebrow: "Chi sono",
@@ -429,8 +515,6 @@ export const siteContent = {
       serviceLocation: "in Florence",
       serviceIntro: "Personalised treatment plans to reduce pain, restore mobility, return to the activities you love and improve your quality of life.",
       imageAlt: "Jamal supports a patient during a squat in the gym",
-      text:
-        "Assessment, treatment and rehabilitation for pain, posture, sports injuries and functional recovery. Care tailored to your needs, goals and the way you move.",
       note: "A thorough initial assessment, clear explanations and a practical treatment plan."
     },
     trust: ["Tailored care pathways", "Physiotherapy and Osteopathy", "Rehabilitation and prevention", "Home visits available"],
@@ -446,7 +530,7 @@ export const siteContent = {
       title: "Targeted, progressive treatments that are easy to follow.",
       intro:
         "Each plan combines the most appropriate tools for your situation: manual therapy, osteopathy, therapeutic exercise, movement education and prevention strategies.",
-      items: commonTreatments.en
+      groups: commonTreatments.en
     },
     about: {
       eyebrow: "About",
@@ -536,8 +620,6 @@ export const siteContent = {
       serviceLocation: "en Florencia",
       serviceIntro: "Planes de tratamiento personalizados para reducir el dolor, recuperar la movilidad, volver a las actividades que te gustan y mejorar tu calidad de vida.",
       imageAlt: "Jamal ayuda a una paciente a hacer una sentadilla en el gimnasio",
-      text:
-        "Evaluación, tratamiento y rehabilitación para dolor, postura, lesiones deportivas y recuperación funcional. Un proceso construido alrededor de tu cuerpo, tus objetivos y la calidad del movimiento.",
       note: "Primera valoración precisa, explicaciones claras y un plan de trabajo concreto."
     },
     trust: ["Procesos a medida", "Fisioterapia y Osteopatía", "Rehabilitación y prevención", "Tratamientos a domicilio"],
@@ -553,7 +635,7 @@ export const siteContent = {
       title: "Tratamientos específicos, progresivos y fáciles de seguir.",
       intro:
         "Cada plan combina las herramientas más adecuadas para tu situación: terapia manual, osteopatía, ejercicio terapéutico, educación del movimiento y estrategias de prevención.",
-      items: commonTreatments.es
+      groups: commonTreatments.es
     },
     about: {
       eyebrow: "Quién soy",
@@ -643,8 +725,6 @@ export const siteContent = {
       serviceLocation: "à Florence",
       serviceIntro: "Des parcours de soins personnalisés pour réduire la douleur, retrouver votre mobilité, reprendre les activités que vous aimez et améliorer votre qualité de vie.",
       imageAlt: "Jamal accompagne une patiente lors d’un squat en salle de sport",
-      text:
-        "Évaluation, traitement et rééducation pour douleur, posture, blessures sportives et récupération fonctionnelle. Un parcours construit autour de votre corps, vos objectifs et la qualité du mouvement.",
       note: "Première évaluation attentive, explications claires et plan de travail concret."
     },
     trust: ["Parcours sur mesure", "Physiothérapie et Ostéopathie", "Rééducation et prévention", "Soins à domicile disponibles"],
@@ -660,7 +740,7 @@ export const siteContent = {
       title: "Traitements ciblés, progressifs et faciles à suivre.",
       intro:
         "Chaque plan associe les outils les plus adaptés : thérapie manuelle, ostéopathie, exercice thérapeutique, éducation au mouvement et stratégies de prévention.",
-      items: commonTreatments.fr
+      groups: commonTreatments.fr
     },
     about: {
       eyebrow: "À propos",

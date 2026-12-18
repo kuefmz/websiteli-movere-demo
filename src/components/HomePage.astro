@@ -28,7 +28,7 @@ const canonical = absoluteUrl(languageMeta[lang].path);
 const whatsappHref = `https://wa.me/${BRAND.contact.whatsappNumber}`;
 const appointmentHref = `${whatsappHref}?text=${encodeURIComponent(content.appointment.message)}`;
 const whatsappLabel = `WhatsApp ${BRAND.contact.phoneDisplay}`;
-const phoneIconPath = "M6.6 10.8c1.5 3 3.7 5.2 6.6 6.6l2.2-2.2c.3-.3.8-.4 1.2-.3 1 .3 2 .5 3.1.5.7 0 1.3.6 1.3 1.3v3.5c0 .7-.6 1.3-1.3 1.3C10.2 21.5 2.5 13.8 2.5 4.3 2.5 3.6 3.1 3 3.8 3h3.5c.7 0 1.3.6 1.3 1.3 0 1.1.2 2.1.5 3.1.1.4 0 .9-.3 1.2l-2.2 2.2Z";
+const whatsappIconPath = "M13.601 2.326A7.854 7.854 0 0 0 7.992.001C3.627.001.068 3.56.068 7.925c0 1.394.363 2.754 1.057 3.952L0 15.999l4.208-1.104a7.93 7.93 0 0 0 3.784.965h.003c4.365 0 7.924-3.56 7.924-7.925a7.87 7.87 0 0 0-2.318-5.609zM7.992 14.522a6.59 6.59 0 0 1-3.356-.918l-.241-.143-2.497.655.666-2.435-.157-.25a6.59 6.59 0 1 1 5.585 3.091zm3.615-4.946c-.198-.099-1.17-.577-1.351-.643-.181-.066-.313-.099-.445.099-.132.198-.511.643-.626.775-.115.132-.231.149-.429.05-.198-.099-.835-.308-1.59-.982-.588-.524-.985-1.171-1.101-1.369-.115-.198-.012-.305.087-.404.09-.089.198-.231.297-.346.099-.115.132-.198.198-.33.066-.132.033-.248-.016-.347-.05-.099-.445-1.073-.61-1.469-.16-.385-.323-.332-.445-.338l-.379-.006c-.132 0-.346.05-.528.248-.181.198-.692.676-.692 1.65 0 .973.709 1.914.808 2.046.099.132 1.395 2.13 3.38 2.987.472.204.84.326 1.127.417.474.151.906.13 1.247.079.38-.057 1.17-.478 1.335-.94.165-.462.165-.858.115-.94-.049-.083-.181-.132-.379-.231z";
 // Toggle these if you want to compare the four points inside the hero vs. below it.
 const showHeroTrustPanel = false;
 const showTrustStrip = true;
@@ -125,7 +125,7 @@ const jsonLd = {
             </div>
           </details>
           <a class="phone-pill" href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label={whatsappLabel}>
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d={phoneIconPath} /></svg>
+            <svg aria-hidden="true" viewBox="0 0 16 16"><path d={whatsappIconPath} /></svg>
             {BRAND.contact.phoneDisplay}
           </a>
           <a class="button button-appointment nav-cta" href="#appointment">
@@ -145,8 +145,7 @@ const jsonLd = {
             <h1 id="hero-title">{content.hero.title}</h1>
             <p class="tagline">{content.hero.tagline}</p>
             <p class="service-line"><strong>{content.hero.service} {content.hero.serviceLocation}</strong></p>
-            <p class="hero-text hero-intro">{content.hero.serviceIntro}</p>
-            <p class="hero-text">{content.hero.text}</p>
+            <p class="hero-text">{content.hero.serviceIntro}</p>
             <div class="hero-actions">
               <a class="button button-appointment" href="#appointment">
                 <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 2a1 1 0 0 1 1 1v1h8V3a1 1 0 1 1 2 0v1h1.5A2.5 2.5 0 0 1 22 6.5v12A2.5 2.5 0 0 1 19.5 21h-15A2.5 2.5 0 0 1 2 18.5v-12A2.5 2.5 0 0 1 4.5 4H6V3a1 1 0 0 1 1-1Zm12.5 8h-15v8.5c0 .28.22.5.5.5h14c.28 0 .5-.22.5-.5V10ZM5 6a.5.5 0 0 0-.5.5V8h15V6.5A.5.5 0 0 0 19 6H5Z"/></svg>
@@ -202,14 +201,21 @@ const jsonLd = {
           <h2 id="treatments-title">{content.treatments.title}</h2>
           <p>{content.treatments.intro}</p>
         </div>
-        <div class="section-wrap treatment-list">
-          {content.treatments.items.map((item) => (
-            <article>
-              <div>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
+        <div class="section-wrap treatment-groups">
+          {content.treatments.groups.map((group) => (
+            <section class="treatment-group" aria-labelledby={`treatment-group-${group.id}`}>
+              <h3 class="treatment-group-title" id={`treatment-group-${group.id}`}>{group.title}</h3>
+              <div class:list={["treatment-list", group.items.length === 4 && "treatment-list-stacked"]}>
+                {group.items.map((item) => (
+                  <article>
+                    <div>
+                      <h4>{item.title}</h4>
+                      <p>{item.text}</p>
+                    </div>
+                  </article>
+                ))}
               </div>
-            </article>
+            </section>
           ))}
         </div>
         <div class="section-wrap inline-cta">
@@ -329,7 +335,7 @@ const jsonLd = {
             <p>{content.appointment.text}</p>
             <div class="appointment-actions">
               <a class="button button-light" href={appointmentHref} target="_blank" rel="noopener noreferrer" aria-label={whatsappLabel}>
-                <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24"><path d={phoneIconPath} /></svg>
+                <svg class="button-icon" aria-hidden="true" viewBox="0 0 16 16"><path d={whatsappIconPath} /></svg>
                 {BRAND.contact.phoneDisplay}
               </a>
               <a class="button button-light" href={`mailto:${BRAND.contact.email}`}>
@@ -353,7 +359,10 @@ const jsonLd = {
         </div>
         <div>
           <h2>{content.footer.contact}</h2>
-          <a href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label={whatsappLabel}>{BRAND.contact.phoneDisplay}</a>
+          <a class="footer-whatsapp" href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label={whatsappLabel}>
+            <svg aria-hidden="true" viewBox="0 0 16 16"><path d={whatsappIconPath} /></svg>
+            {BRAND.contact.phoneDisplay}
+          </a>
           <a href={`mailto:${BRAND.contact.email}`}>{BRAND.contact.email}</a>
         </div>
         <div>
