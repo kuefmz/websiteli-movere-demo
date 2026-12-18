@@ -316,9 +316,10 @@ export const siteContent = {
     },
     hero: {
       eyebrow: "MOVERE",
-      title: "MOVERE",
+      title: "Movere",
       tagline: "movimento è vita",
       service: "Fisioterapia e Osteopatia",
+      serviceLocation: "a Firenze",
       imageAlt: "Jamal assiste una paziente durante uno squat in palestra",
       text:
         "Valutazione, trattamento e riabilitazione per dolore, postura, infortuni sportivi e recupero funzionale. Un percorso costruito sul tuo corpo, sui tuoi obiettivi e sulla qualità del movimento.",
@@ -421,9 +422,10 @@ export const siteContent = {
     },
     hero: {
       eyebrow: "MOVERE",
-      title: "MOVERE",
+      title: "Movere",
       tagline: "movement is life",
       service: "Physiotherapy and Osteopathy",
+      serviceLocation: "in Florence",
       imageAlt: "Jamal supports a patient during a squat in the gym",
       text:
         "Assessment, treatment and rehabilitation for pain, posture, sports injuries and functional recovery. Care tailored to your needs, goals and the way you move.",
@@ -526,9 +528,10 @@ export const siteContent = {
     },
     hero: {
       eyebrow: "MOVERE",
-      title: "MOVERE",
+      title: "Movere",
       tagline: "movimiento es vida",
       service: "Fisioterapia y Osteopatía",
+      serviceLocation: "en Florencia",
       imageAlt: "Jamal ayuda a una paciente a hacer una sentadilla en el gimnasio",
       text:
         "Evaluación, tratamiento y rehabilitación para dolor, postura, lesiones deportivas y recuperación funcional. Un proceso construido alrededor de tu cuerpo, tus objetivos y la calidad del movimiento.",
@@ -631,9 +634,10 @@ export const siteContent = {
     },
     hero: {
       eyebrow: "MOVERE",
-      title: "MOVERE",
+      title: "Movere",
       tagline: "le mouvement est la vie",
       service: "Physiothérapie et Ostéopathie",
+      serviceLocation: "à Florence",
       imageAlt: "Jamal accompagne une patiente lors d’un squat en salle de sport",
       text:
         "Évaluation, traitement et rééducation pour douleur, posture, blessures sportives et récupération fonctionnelle. Un parcours construit autour de votre corps, vos objectifs et la qualité du mouvement.",

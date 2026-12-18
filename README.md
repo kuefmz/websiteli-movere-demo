@@ -100,11 +100,11 @@ Brand values live in:
 src/config/brand.ts
 ```
 
-Approved palette (sRGB from page 2 of the original Illustrator logo):
+Approved palette (hex values from the supplied brand guide):
 
 - Charcoal: `#282825`
 - Off-white: `#F6F5F5`
-- Teal-blue: `#1498A9`
+- Teal-blue: `#4295A6`
 - Appointment buttons only: `#B83B34` (hover: `#8F241F`)
 
 The CSS variables are set from `src/config/brand.ts` in `src/components/HomePage.astro`.
@@ -113,7 +113,7 @@ The primary typeface is the supplied Roboto family, self-hosted under `public/as
 ## Edit Logo
 
 The original, complete 18-artboard Illustrator file is preserved in `assets/brand/MOVERECLINIC_logo.ai`.
-The live header and footer use the unaltered vector paths from artboard 2, with the outer empty margins and solid background removed for web layout, in `public/assets/brand/movere-page-2.svg`.
+The live header and footer use the original vector paths from artboard 2 with the brand-guide teal applied, with the outer empty margins and solid background removed for web layout, in `public/assets/brand/movere-page-2.svg`.
 The favicon uses its original icon on the brand charcoal background.
 
 ## Browser Tab Icon

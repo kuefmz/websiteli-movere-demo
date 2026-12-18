@@ -8,11 +8,11 @@ Movere is a physiotherapy and movement care practice in Florence / Firenze, Ital
 
 - Name: Movere
 - Visual identity: charcoal, off-white, teal-blue, and red exclusively for appointment CTAs.
-- Approved palette extracted from page 2: `#282825`, `#F6F5F5`, `#1498A9`; appointment red `#B83B34`.
+- Approved brand-guide palette: `#282825`, `#F6F5F5`, `#4295A6`; appointment red `#B83B34`.
 - Typeface: Roboto, all 12 original supplied TTF files in `public/assets/fonts/`.
 - Tone: premium, calm, confident, medical, human, and trustworthy.
 - Original Illustrator asset: `assets/brand/MOVERECLINIC_logo.ai` (all 18 pages).
-- Live logo: `public/assets/brand/movere-page-2.svg`, the second artboard's vector artwork, cropped to remove empty margins and with transparent background.
+- Live logo: `public/assets/brand/movere-page-2.svg`, the second artboard's vector artwork, cropped to remove empty margins and with transparent background; teal matches the supplied brand guide.
 - Keep the approved artwork unchanged; use the icon and complete Movere Clinic wordmark.
 
 ## Tech Stack

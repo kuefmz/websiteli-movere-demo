@@ -144,7 +144,7 @@ const jsonLd = {
           <div class="hero-copy">
             <h1 id="hero-title">{content.hero.title}</h1>
             <p class="tagline">{content.hero.tagline}</p>
-            <p class="service-line">{content.hero.service}</p>
+            <p class="service-line"><strong>{content.hero.service}</strong> {content.hero.serviceLocation}</p>
             <p class="hero-text">{content.hero.text}</p>
             <div class="hero-actions">
               <a class="button button-appointment" href="#appointment">
@@ -182,9 +182,8 @@ const jsonLd = {
           <p>{content.conditions.intro}</p>
         </div>
         <div class="section-wrap card-grid conditions-grid">
-          {content.conditions.items.map((item, index) => (
+          {content.conditions.items.map((item) => (
             <article class="clinic-card">
-              <span class="card-index">{String(index + 1).padStart(2, "0")}</span>
               <div>
                 <h3>{item.title}</h3>
                 <p>{item.text}</p>
