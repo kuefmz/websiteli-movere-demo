@@ -142,10 +142,12 @@ const jsonLd = {
         <div class="hero-overlay" aria-hidden="true"></div>
         <div class:list={["section-wrap", "hero-grid", !showHeroTrustPanel && "hero-grid-single"]}>
           <div class="hero-copy">
-            <h1 class="hero-brand" id="hero-title">
-              <img src={withBase(BRAND.logo)} alt={`${content.hero.title} Clinic`} width="271" height="78" decoding="async" />
-            </h1>
-            <p class="tagline">{content.hero.tagline}</p>
+            <div class="hero-lockup">
+              <h1 class="hero-brand" id="hero-title">
+                <img src={withBase(BRAND.logo)} alt={`${content.hero.title} Clinic`} width="271" height="78" decoding="async" />
+              </h1>
+              <p class="tagline">{content.hero.tagline}</p>
+            </div>
             <p class="service-line"><strong>{content.hero.service} {content.hero.serviceLocation}</strong></p>
             <p class="hero-text">{content.hero.serviceIntro}</p>
             <div class="hero-actions">
@@ -237,20 +239,22 @@ const jsonLd = {
 
           <div class="about-main">
             <aside class="about-profile" aria-label={content.about.subtitle}>
-              <div class="about-photo-frame">
-                <img
-                  class="about-photo"
-                  src={withBase(aboutPhoto)}
-                  alt={`${content.about.title}, ${content.about.subtitle}`}
-                  width="910"
-                  height="802"
-                  loading="eager"
-                  decoding="async"
-                />
-              </div>
-              <div>
-                <h3>{content.about.title}</h3>
-                <p>{content.about.subtitle}</p>
+              <div class="about-identity">
+                <div class="about-photo-frame">
+                  <img
+                    class="about-photo"
+                    src={withBase(aboutPhoto)}
+                    alt={`${content.about.title}, ${content.about.subtitle}`}
+                    width="910"
+                    height="802"
+                    loading="eager"
+                    decoding="async"
+                  />
+                </div>
+                <div>
+                  <h3>{content.about.title}</h3>
+                  <p>{content.about.subtitle}</p>
+                </div>
               </div>
               <ul class="about-credentials" aria-label={content.accessibility.qualifications}>
                 {content.about.credentials.map((credential) => (

@@ -405,7 +405,7 @@ export const siteContent = {
     hero: {
       eyebrow: "MOVERE",
       title: "Movere",
-      tagline: "movimento è vita",
+      tagline: "Movimento è vita",
       service: "Fisioterapia e Osteopatia",
       serviceLocation: "a Firenze",
       serviceIntro: "Percorsi personalizzati per ridurre il dolore, recuperare la mobilità, tornare alle attività che ami e migliorare la qualità della vita.",
@@ -514,7 +514,7 @@ export const siteContent = {
     hero: {
       eyebrow: "MOVERE",
       title: "Movere",
-      tagline: "movement is life",
+      tagline: "Movement is life",
       service: "Physiotherapy and Osteopathy",
       serviceLocation: "in Florence",
       serviceIntro: "Personalised treatment plans to reduce pain, restore mobility, return to the activities you love and improve your quality of life.",
@@ -623,7 +623,7 @@ export const siteContent = {
     hero: {
       eyebrow: "MOVERE",
       title: "Movere",
-      tagline: "movimiento es vida",
+      tagline: "Movimiento es vida",
       service: "Fisioterapia y Osteopatía",
       serviceLocation: "en Florencia",
       serviceIntro: "Planes de tratamiento personalizados para reducir el dolor, recuperar la movilidad, volver a las actividades que te gustan y mejorar tu calidad de vida.",
@@ -732,7 +732,7 @@ export const siteContent = {
     hero: {
       eyebrow: "MOVERE",
       title: "Movere",
-      tagline: "le mouvement est la vie",
+      tagline: "Le mouvement est la vie",
       service: "Physiothérapie et Ostéopathie",
       serviceLocation: "à Florence",
       serviceIntro: "Des parcours de soins personnalisés pour réduire la douleur, retrouver votre mobilité, reprendre les activités que vous aimez et améliorer votre qualité de vie.",
