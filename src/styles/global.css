@@ -433,11 +433,23 @@ h4 {
   line-height: 1.35;
 }
 
+.hero-brand {
+  width: min(100%, 25rem);
+  max-width: none;
+}
+
+.hero-brand img {
+  width: 100%;
+  height: auto;
+}
+
 .tagline {
-  margin: 0.55rem 0 0;
+  margin: 0.65rem 0 0;
   font-family: var(--font-display);
-  font-size: clamp(1.85rem, 3.3vw, 2.75rem);
-  color: rgb(var(--color-white-rgb) / 0.86);
+  font-size: clamp(1.35rem, 2.5vw, 2.15rem);
+  font-weight: 400;
+  color: var(--color-accent-soft);
+  letter-spacing: 0.025em;
 }
 
 .service-line {
@@ -798,21 +810,46 @@ h4 {
 }
 
 .about-credentials {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.38rem;
+  display: grid;
+  width: min(100%, 22rem);
+  gap: 1rem;
+  list-style: none;
+  padding: 1rem 0.45rem 0.25rem;
+  margin: 0.5rem 0 0;
+  border-top: 1px solid rgb(var(--color-white-rgb) / 0.15);
+  text-align: left;
+}
+
+.about-credentials li {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  align-items: start;
+  gap: 0.7rem;
+}
+
+.credential-icon {
+  width: 1.45rem;
+  height: 1.45rem;
+  color: var(--color-accent-soft);
+  margin-top: 0.05rem;
+}
+
+.about-credentials li div {
+  display: grid;
+  gap: 0.16rem;
+}
+
+.about-credentials strong {
+  color: var(--color-white);
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.35;
 }
 
 .about-credentials span {
-  border: 1px solid rgb(var(--color-white-rgb) / 0.2);
-  border-radius: 999px;
-  background: rgb(var(--color-white-rgb) / 0.08);
-  padding: 0.28rem 0.44rem;
-  color: rgb(var(--color-white-rgb) / 0.86);
-  font-size: 0.66rem;
-  font-weight: 900;
-  line-height: 1.2;
+  color: rgb(var(--color-white-rgb) / 0.8);
+  font-size: 0.84rem;
+  line-height: 1.4;
 }
 
 .about-story {

@@ -432,7 +432,11 @@ export const siteContent = {
       title: "Jamal Alzaidy",
       subtitle: "Fisioterapista e Osteopata",
       intro: "Un approccio clinico e umano per recuperare autonomia, movimento e qualità di vita.",
-      credentials: ["BSc Fisioterapia", "MSc Osteopatia", "Master Neuro-Riabilitazione"],
+      credentials: [
+        { degree: "Laurea in Fisioterapia", university: "Università degli Studi di Firenze", location: "Firenze, Italia" },
+        { degree: "MSc in Osteopatia", university: "University College of Osteopathy", location: "Londra, Regno Unito" },
+        { degree: "Master in Neuroriabilitazione", university: "Universidad Pablo de Olavide", location: "Siviglia, Spagna" }
+      ],
       body: [
         "Sono Jamal, fisioterapista ed osteopata. Accompagno ogni persona nel recupero della **funzionalità** e del **benessere** con trattamenti personalizzati, basati sulle più recenti evidenze scientifiche e su un ascolto attento delle **esigenze individuali**.",
         "Ho lavorato sia in ambito ospedaliero sia ambulatoriale, seguendo pazienti con bisogni diversi e spesso complessi: riabilitazione post-operatoria e sportiva, disturbi neurologici, patologie dell'età geriatrica e percorsi di **recupero funzionale**.",
@@ -537,7 +541,11 @@ export const siteContent = {
       title: "Jamal Alzaidy",
       subtitle: "Physiotherapist and Osteopath",
       intro: "A clinical, human approach to restore autonomy, movement and quality of life.",
-      credentials: ["BSc Physiotherapy", "MSc Osteopathy", "Master's in Neuro-Rehabilitation"],
+      credentials: [
+        { degree: "BSc in Physiotherapy", university: "University of Florence", location: "Florence, Italy" },
+        { degree: "MSc in Osteopathy", university: "University College of Osteopathy", location: "London, United Kingdom" },
+        { degree: "Master’s in Neurorehabilitation", university: "Pablo de Olavide University", location: "Seville, Spain" }
+      ],
       body: [
         "I am Jamal, a physiotherapist and osteopath. I help each person regain **function** and **wellbeing** through personalised treatments based on the latest scientific evidence and careful attention to **individual needs**.",
         "I have worked in both hospital and outpatient settings, caring for patients with varied and often complex needs: post-operative and sports rehabilitation, neurological disorders, geriatric conditions and programmes for **functional recovery**.",
@@ -642,7 +650,11 @@ export const siteContent = {
       title: "Jamal Alzaidy",
       subtitle: "Fisioterapeuta y Osteópata",
       intro: "Un enfoque clínico y humano para recuperar autonomía, movimiento y calidad de vida.",
-      credentials: ["BSc Fisioterapia", "MSc Osteopatía", "Máster en Neuro-Rehabilitación"],
+      credentials: [
+        { degree: "Grado en Fisioterapia", university: "Universidad de Florencia", location: "Florencia, Italia" },
+        { degree: "MSc en Osteopatía", university: "University College of Osteopathy", location: "Londres, Reino Unido" },
+        { degree: "Máster en Neurorrehabilitación", university: "Universidad Pablo de Olavide", location: "Sevilla, España" }
+      ],
       body: [
         "Soy Jamal, fisioterapeuta y osteópata. Acompaño a cada persona en la recuperación de la **funcionalidad** y el **bienestar** con tratamientos personalizados, basados en la evidencia científica más reciente y en una escucha atenta de las **necesidades individuales**.",
         "He trabajado tanto en el ámbito hospitalario como en el ambulatorio, atendiendo a pacientes con necesidades diversas y a menudo complejas: rehabilitación postoperatoria y deportiva, trastornos neurológicos, patologías geriátricas y programas de **recuperación funcional**.",
@@ -747,7 +759,11 @@ export const siteContent = {
       title: "Jamal Alzaidy",
       subtitle: "Physiothérapeute et Ostéopathe",
       intro: "Une approche clinique et humaine pour retrouver autonomie, mouvement et qualité de vie.",
-      credentials: ["BSc Physiothérapie", "MSc Ostéopathie", "Master en Neuro-Rééducation"],
+      credentials: [
+        { degree: "BSc en Physiothérapie", university: "Université de Florence", location: "Florence, Italie" },
+        { degree: "MSc en Ostéopathie", university: "University College of Osteopathy", location: "Londres, Royaume-Uni" },
+        { degree: "Master en Neurorééducation", university: "Université Pablo de Olavide", location: "Séville, Espagne" }
+      ],
       body: [
         "Je suis Jamal, physiothérapeute et ostéopathe. J'accompagne chaque personne dans le rétablissement de ses **capacités fonctionnelles** et de son **bien-être** grâce à des traitements personnalisés, fondés sur les données scientifiques les plus récentes et une écoute attentive des **besoins individuels**.",
         "J'ai travaillé à la fois en milieu hospitalier et en consultation ambulatoire, auprès de patients aux besoins variés et souvent complexes : rééducation post-opératoire et sportive, troubles neurologiques, pathologies gériatriques et parcours de **récupération fonctionnelle**.",

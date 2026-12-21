@@ -17,7 +17,7 @@ export const BRAND = {
   logo: "/assets/brand/movere-page-2.svg",
   favicon: "/assets/brand/movere-icon.png",
   heroImage: "/assets/jamal-rehabilitation-squat.webp",
-  treatmentImage: "/assets/jamal-manual-treatment.webp",
+  treatmentImage: "/assets/jamal-manual-treatment-rebranded.webp",
   contact: {
     phoneDisplay,
     whatsappNumber: phoneDisplay.replace(/\D/g, ""),

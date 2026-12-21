@@ -142,7 +142,9 @@ const jsonLd = {
         <div class="hero-overlay" aria-hidden="true"></div>
         <div class:list={["section-wrap", "hero-grid", !showHeroTrustPanel && "hero-grid-single"]}>
           <div class="hero-copy">
-            <h1 id="hero-title">{content.hero.title}</h1>
+            <h1 class="hero-brand" id="hero-title">
+              <img src={withBase(BRAND.logo)} alt={`${content.hero.title} Clinic`} width="271" height="78" decoding="async" />
+            </h1>
             <p class="tagline">{content.hero.tagline}</p>
             <p class="service-line"><strong>{content.hero.service} {content.hero.serviceLocation}</strong></p>
             <p class="hero-text">{content.hero.serviceIntro}</p>
@@ -250,9 +252,21 @@ const jsonLd = {
                 <h3>{content.about.title}</h3>
                 <p>{content.about.subtitle}</p>
               </div>
-              <div class="about-credentials" aria-label={content.accessibility.qualifications}>
-                {content.about.credentials.map((credential) => <span>{credential}</span>)}
-              </div>
+              <ul class="about-credentials" aria-label={content.accessibility.qualifications}>
+                {content.about.credentials.map((credential) => (
+                  <li>
+                    <svg class="credential-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m2 10 10-5 10 5-10 5-10-5Z" />
+                      <path d="M6 12v5c3.6 3.2 8.4 3.2 12 0v-5M22 10v5" />
+                    </svg>
+                    <div>
+                      <strong>{credential.degree}</strong>
+                      <span>{credential.university}</span>
+                      <span>{credential.location}</span>
+                    </div>
+                  </li>
+                ))}
+              </ul>
             </aside>
 
             <div class="about-story">
